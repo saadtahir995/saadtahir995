@@ -53,7 +53,7 @@ React Native Developer with expertise in React Native CLI and Expo for building 
 ## 🚀 Professional Experience
 
 ### React Native Developer | Fauree (Dubai)
-*December 2025 - Present*
+*December 2025 - October 2026*
 
 - Working as a React Native Developer at Fauree using React Native CLI and Expo for cross-platform mobile app development
 - Developed and deployed multiple mobile applications for both Android and iOS platforms
